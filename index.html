@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="CASAS, NIZZY COLEEN " content="width=device-width, initial-scale=1.0">
+    <meta name="BSIT 1B" content="A sample student academic dashboard created with HTML5 and CSS3.">
+    <title>Student Academic Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <a class="brand" href="#dashboard" aria-label="Student Academic Dashboard home">
+                <span class="brand-mark">SA</span>
+                <span><strong>Student Portal</strong><small>Academic Dashboard</small></span>
+            </a>
+
+            <p class="nav-heading">MAIN MENU</p>
+            <nav class="navigation" aria-label="Main navigation">
+                <a class="nav-link active" href="#dashboard"><span class="nav-icon">⌂</span>Dashboard</a>
+                <a class="nav-link" href="#subjects"><span class="nav-icon">▤</span>Subjects</a>
+                <a class="nav-link" href="#schedule"><span class="nav-icon">▦</span>Class Schedule</a>
+                <a class="nav-link" href="#announcements"><span class="nav-icon">◉</span>Announcements</a>
+                <a class="nav-link" href="#tasks"><span class="nav-icon">✓</span>Task Reminders</a>
+            </nav>
+
+            <div class="sidebar-note">
+                <span class="note-icon">✦</span>
+                <strong>Keep learning!</strong>
+                <p>Small progress every day leads to great achievements.</p>
+            </div>
+            <div class="sidebar-bottom">PROGRAMMING II <span>•</span> WEEK 01</div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">ACADEMIC YEAR 2026–2027</p>
+                    <h1>Student Academic Dashboard</h1>
+                </div>
+                <div class="term-pill"><span class="status-dot"></span> First Semester</div>
+            </header>
+
+            <section class="welcome-section" id="dashboard">
+                <div>
+                    <p class="eyebrow light">YOUR LEARNING SPACE</p>
+                    <h2>Welcome back, NIZZY!</h2>
+                    <p>Stay organized, keep track of your classes, and make this semester count.</p>
+                </div>
+                <div class="welcome-decoration" aria-hidden="true">✧</div>
+            </section>
+
+            <section class="section-block" aria-labelledby="student-heading">
+                <div class="section-heading">
+                    <div><p class="eyebrow">PROFILE</p><h2 id="student-heading">Student Information</h2></div>
+                    <span class="small-tag">SAMPLE PROFILE</span>
+                </div>
+                <div class="profile-card">
+                    <div class="avatar" aria-hidden="true">NC</div>
+                    <div class="student-name"><h3>NIZZY COLEEN CASAS</h3><p>Information Technology Student</p></div>
+                    <div class="profile-details">
+                        <div><span>COURSE</span><strong>BS Information Technology</strong></div>
+                        <div><span>YEAR LEVEL</span><strong>First Year</strong></div>
+                        <div><span>SECTION</span><strong>BSIT-IA</strong></div>
+                        <div><span>ACADEMIC YEAR</span><strong>2026–2027</strong></div>
+                        <div><span>SEMESTER</span><strong>First Semester</strong></div>
+                    </div>
+                
+            </section>
+
+            <section class="section-block" aria-labelledby="overview-heading">
+                <div class="section-heading">
+                    <div><p class="eyebrow">AT A GLANCE</p><h2 id="overview-heading">Academic Overview</h2></div>
+                </div>
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <div class="stat-icon blue">▤</div><p>Total Enrolled Subjects</p><strong>5</strong><span>Subjects this semester</span>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-icon violet">◷</div><p>Total Academic Units</p><strong>15</strong><span>Combined subject units</span>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-icon orange">!</div><p>Pending Activities</p><strong>2</strong><span>Need your attention</span>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-icon green">✓</div><p>Completed Activities</p><strong>1</strong><span>Great work so far</span>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section-block" id="subjects" aria-labelledby="subjects-heading">
+                <div class="section-heading">
+                    <div><p class="eyebrow">ENROLLMENT</p><h2 id="subjects-heading">Enrolled Subjects</h2></div>
+                    <span class="small-tag">5 SUBJECTS</span>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Subject Code</th><th>Subject Description</th><th>Instructor</th><th>Units</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="code-chip">IT 101</span></td><td>Introduction to Computing</td><td>Prof. Maria Reyes</td><td>3</td></tr>
+                            <tr><td><span class="code-chip">PROG 102</span></td><td>Programming II</td><td>Prof. Daniel Cruz</td><td>3</td></tr>
+                            <tr><td><span class="code-chip">MATH 101</span></td><td>Mathematics in the Modern World</td><td>Prof. Angela Santos</td><td>3</td></tr>
+                            <tr><td><span class="code-chip">GE 103</span></td><td>Readings in Philippine History</td><td>Prof. John Garcia</td><td>3</td></tr>
+                            <tr><td><span class="code-chip">PE 101</span></td><td>Physical Education 1</td><td>Prof. Carlo Mendoza</td><td>3</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="section-block" id="schedule" aria-labelledby="schedule-heading">
+                <div class="section-heading">
+                    <div><p class="eyebrow">WEEKLY PLAN</p><h2 id="schedule-heading">Weekly Class Schedule</h2></div>
+                    <span class="small-tag">SAMPLE SCHEDULE</span>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Day</th><th>Subject</th><th>Time</th><th>Room</th></tr></thead>
+                        <tbody>
+                            <tr><td>Monday</td><td>Introduction to Computing</td><td>8:00 AM – 10:00 AM</td><td>Lab 1</td></tr>
+                            <tr><td>Tuesday</td><td>Programming II</td><td>9:00 AM – 12:00 PM</td><td>Lab 2</td></tr>
+                            <tr><td>Wednesday</td><td>Mathematics in the Modern World</td><td>10:00 AM – 12:00 PM</td><td>Room 204</td></tr>
+                            <tr><td>Thursday</td><td>Readings in Philippine History</td><td>1:00 PM – 3:00 PM</td><td>Room 105</td></tr>
+                            <tr><td>Friday</td><td>Physical Education 1</td><td>7:00 AM – 9:00 AM</td><td>Gymnasium</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <div class="two-column">
+                <section class="section-block" id="announcements" aria-labelledby="announcements-heading">
+                    <div class="section-heading">
+                        <div><p class="eyebrow">LATEST UPDATES</p><h2 id="announcements-heading">Announcements</h2></div>
+                    </div>
+                    <div class="announcement-list">
+                        <article class="announcement-item"><span class="announcement-icon blue">▣</span><div><span class="announcement-date">DECEMBER 09, 2026</span><h3>Upcoming Prelim Examination</h3><p>Review the topics discussed in class and prepare for the preliminary examination.</p></div></article>
+                        <article class="announcement-item"><span class="announcement-icon orange">↥</span><div><span class="announcement-date">DECEMBER 07, 2026</span><h3>Laboratory Activity Submission</h3><p>Submit your Week 01 Programming II activity through Google Classroom.</p></div></article>
+                        <article class="announcement-item"><span class="announcement-icon green">◷</span><div><span class="announcement-date">DECEMBER 05, 2026</span><h3>Class Schedule Update</h3><p>Check the posted weekly schedule and confirm your assigned classroom.</p></div></article>
+                    </div>
+                </section>
+
+                <section class="section-block" id="tasks" aria-labelledby="tasks-heading">
+                    <div class="section-heading">
+                        <div><p class="eyebrow">STAY ON TRACK</p><h2 id="tasks-heading">Task Reminders</h2></div>
+                    </div>
+                    <div class="task-list">
+                        <article class="task-item"><span class="task-check pending">!</span><div><h3>Programming II Activity</h3><p>Week 01 – Student Dashboard</p></div><span class="task-status pending-text">Pending</span></article>
+                        <article class="task-item"><span class="task-check completed">✓</span><div><h3>Mathematics Assignment</h3><p>Practice exercises</p></div><span class="task-status completed-text">Completed</span></article>
+                        <article class="task-item"><span class="task-check pending">!</span><div><h3>Reading Assignment</h3><p>Read the assigned chapter</p></div><span class="task-status pending-text">Pending</span></article>
+                    </div>
+                </section>
+            </div>
+
+            <footer class="footer">
+                <div><strong>PROGRAMMING II</strong><p>Student Academic Dashboard • Academic Year 2026–2027</p></div>
+                <p>Developed by <strong>[Your Name or GitHub Username]</strong></p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
